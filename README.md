@@ -1,54 +1,165 @@
-Vou ler a skill de Premium UI Design para te explicar com base no que ela realmente diz.
+# 🌿 Junior PDV — Beyond Retail
 
-Li a skill. Ela define o Junior PDV como um sistema de ponto de venda para uma pequena mercearia/loja de conveniência brasileira, e a interface deve parecer um **produto comercial polido**, não um painel administrativo genérico, sem perder a rapidez no uso diário.
+**Sistema de ponto de venda e gestão comercial para a Mercearia Junior.**
 
-## Cores da identidade visual (paleta Pistachio)
+O Junior PDV é uma aplicação web desenvolvida para simplificar as operações de uma pequena mercearia, reunindo vendas, controle de estoque, gestão financeira e relatórios em uma única plataforma.
 
-| Cor | Código | Papel sugerido |
-|---|---|---|
-| Verde floresta | `#1B3B1A` | O mais escuro, bom para textos importantes e fundos fortes |
-| Verde profundo | `#2E5D2C` | Cor principal de marca, botões e elementos de destaque |
-| Pistache | `#5B8F43` | Tom intermediário, ícones e estados ativos |
-| Verde vivo | `#8FCF6A` | Destaques e acentos |
-| Verde suave | `#C7E9A5` | Fundos de realce e selos |
-| Verde névoa | `#F3FBE6` | Fundos de página e áreas claras |
+O projeto tem como prioridade a confiabilidade dos dados, a facilidade de utilização e a eficiência nas operações diárias.
 
-Além dessas, usa-se **branco e cinzas neutros** nas superfícies de leitura. A regra de ouro é que **verde claro nunca deve ser usado em texto pequeno sobre fundo branco**, porque o contraste fica baixo e a leitura sofre.
+---
 
-**Tipografia e ícones:** fonte Inter ou Manrope, e ícones da biblioteca Lucide.
+## 🎯 Objetivo
 
-**Direção visual:** premium e moderno, com um *glassmorphism* contido. Glassmorphism é o efeito de vidro fosco, com translucidez e desfoque. Pode aparecer em uma barra lateral flutuante e na barra superior, mas formulários, tabelas, totais e dados financeiros devem ficar em superfícies sólidas e de alto contraste. Nem tudo deve ser translúcido.
+Desenvolver um sistema de gestão comercial moderno, intuitivo e responsivo, adequado à realidade de pequenos estabelecimentos brasileiros.
 
-## Princípios de UX
+O Junior PDV busca substituir controles manuais e informações dispersas por uma solução centralizada, com histórico confiável e dados organizados.
 
-- **Velocidade e clareza antes de decoração**, principalmente na tela do PDV (a tela de vendas).
-- **Hierarquia clara:** espaçamento previsível, rótulos legíveis e uma ação principal óbvia em cada tela.
-- **Estados vazios que orientam:** quando não há dados, a tela explica o que a pessoa pode fazer em seguida.
-- **Todos os estados cobertos:** carregamento, sucesso, validação e erro.
-- **Animações sutis**, que respeitam a preferência do sistema de reduzir movimento (`prefers-reduced-motion`).
-- **Nada de controles decorativos** que não fazem nada.
-- **Nada de métricas, atividades ou dados de negócio falsos** apresentados como se fossem reais.
+## ✨ Funcionalidades planejadas
 
-## Cuidados com responsividade
+### Ponto de venda
+- Busca de produtos por nome e código de barras.
+- Carrinho de compras.
+- Descontos fixos e percentuais.
+- Pagamentos em dinheiro, Pix, débito e crédito.
+- Pagamentos divididos.
+- Cálculo automático de troco.
+- Comprovantes digitais e impressão.
 
-A skill exige que o layout funcione em **desktop, tablet e celular**. Na prática, isso significa:
+### Produtos e estoque
+- Cadastro e gerenciamento de produtos.
+- Categorias personalizáveis.
+- Controle de preços e custos.
+- Movimentações de estoque.
+- Alertas de estoque baixo.
+- Suporte a quantidades fracionadas.
+- Controle de vendas excepcionais com estoque insuficiente.
 
-- O layout precisa se adaptar a telas estreitas (item 3 do checklist).
-- Totais e valores financeiros devem ser fáceis de enxergar em qualquer tamanho de tela.
-- Foco, hover, estados desabilitados, carregamento e erro precisam existir em todos os tamanhos.
+### Financeiro
+- Abertura e fechamento de caixa.
+- Entradas e saídas.
+- Sangria e suprimento.
+- Registro de despesas.
+- Conferência de valores.
+- Histórico financeiro.
 
-A skill não detalha números específicos, como larguras de quebra de layout ou tamanho mínimo de botões. Isso fica para definirmos na hora de construir. Como a loja pode usar tablet ou celular no balcão, vale pensar em botões grandes o bastante para toque.
+### Relatórios
+- Vendas por período.
+- Produtos mais vendidos.
+- Lucro bruto estimado.
+- Formas de pagamento.
+- Movimentações de caixa.
+- Estoque baixo.
+- Histórico de cancelamentos.
 
-## Checklist de revisão da skill
+### Backup
+- Exportação de dados em JSON.
+- Restauração com validação.
+- Controle de versão do banco.
+- Proteção contra substituição acidental de dados.
 
-1. A ação principal é óbvia?
-2. Um operador de loja entende a tela sem treinamento?
-3. O layout se adapta a telas estreitas?
-4. Totais e valores importantes são fáceis de ler rapidamente?
-5. O contraste é suficiente?
-6. Foco, hover, desabilitado, carregamento e erro estão cobertos?
-7. As animações respeitam a redução de movimento?
+---
 
-**Regra para alterações:** em telas já existentes, preservar os tokens de marca (cores, fontes e espaçamentos já definidos) e evitar redesenhar o que não tem relação com o pedido.
+## 🎨 Identidade visual
 
-Quando quiser, podemos começar pelo plano da tela do PDV, ainda sem código, definindo o que fica visível, o que é ação principal e como ela se reorganiza no tablet e no celular.
+O projeto utiliza uma identidade visual própria, baseada na paleta **Pistachio**.
+
+| Cor | Código |
+|---|---|
+| Forest Green | `#1B3B1A` |
+| Deep Green | `#2E5D2C` |
+| Pistachio Green | `#5B8F43` |
+| Bright Green | `#8FCF6A` |
+| Soft Green | `#C7E9A5` |
+| Mist Green | `#F3FBE6` |
+
+A interface busca combinar estética premium, legibilidade e praticidade.
+
+## 🛠️ Tecnologias planejadas
+
+| Tecnologia | Finalidade |
+|---|---|
+| React | Interface |
+| TypeScript | Tipagem e segurança |
+| Vite | Desenvolvimento e build |
+| Tailwind CSS | Estilização |
+| Motion | Animações |
+| Recharts | Gráficos |
+| Lucide React | Ícones |
+| Dexie.js | Persistência local |
+| IndexedDB | Banco de dados |
+| PWA | Instalação e funcionamento offline |
+
+## 🏗️ Arquitetura
+
+O projeto será organizado por funcionalidades e responsabilidades, separando:
+
+- Interface e componentes.
+- Regras de negócio.
+- Persistência de dados.
+- Serviços e utilitários.
+- Testes e validações.
+
+O banco local será baseado em IndexedDB, utilizando Dexie.js.
+
+As operações de venda, pagamento e estoque deverão preservar a integridade dos dados por meio de transações atômicas.
+
+## 📌 Decisões importantes do projeto
+
+- Aplicação inicialmente local, sem backend.
+- Sem login na primeira versão.
+- Um único administrador.
+- Sem vendas fiado.
+- Sem contas a receber.
+- Pagamentos divididos permitidos.
+- Descontos sujeitos a limite configurável.
+- Histórico das vendas preservado.
+- Cancelamentos com justificativa e reversão.
+- Fornecedores e módulo de compras fora do escopo inicial.
+- Backup manual como mecanismo de proteção dos dados.
+
+## 📂 Estrutura de documentação
+
+```text
+junior-pdv/
+├── README.md
+├── CLAUDE.md
+└── .claude/
+    └── agents/
+        ├── project-architect.md
+        ├── ui-ux-designer.md
+        ├── frontend-engineer.md
+        ├── database-architect.md
+        ├── financial-logic-specialist.md
+        └── qa-engineer.md
+```
+
+## 🚧 Status do desenvolvimento
+
+**Fase atual: Planejamento e especificação.**
+
+O projeto está em fase de organização arquitetural e definição das regras de negócio.
+
+As funcionalidades descritas neste README representam o escopo planejado, não funcionalidades já implementadas.
+
+A implementação, os testes e a validação serão realizados progressivamente.
+
+## 🧪 Qualidade e confiabilidade
+
+O desenvolvimento seguirá critérios de qualidade que incluem:
+
+- Testes unitários e de integração.
+- Validação das regras financeiras.
+- Integridade do estoque.
+- Preservação do histórico.
+- Segurança de backup e restauração.
+- Responsividade e acessibilidade.
+
+## 📜 Licença
+
+Licença ainda não definida.
+
+---
+
+**Junior PDV — Beyond Retail**
+
+*Mais controle, mais organização e uma gestão melhor para o comércio.*
